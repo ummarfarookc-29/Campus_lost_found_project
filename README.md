@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Loop — Lost & Found Portal
 
 Individual project starter for Sai University, School of Computing and Data Science, B.Tech Computer Science, Academic Year 2026–2027. This is a full-stack Express/MongoDB application with a responsive HTML/CSS/JavaScript client.
@@ -61,3 +62,6 @@ Use the cloud host and database approved by your instructor. Configure `MONGODB_
 ## Project report
 
 See `PROJECT-REPORT-DRAFT.md`. Replace every bracketed prompt with your own verified details, screenshots, test results, deployment details, and personal AI-use disclosure. Understand and be ready to explain the code in the viva.
+=======
+# Campus_lost_found_project
+>>>>>>> 401786d052ad0a2e0863fc3fae6a5f2f4b278d37
